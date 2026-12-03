@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track Your Expenses · تتبّع مصاريفك — free template</title>
+<meta name="description" content="A free, simple Google Sheets template to plan your money, set a monthly budget, log spending and save for goals. English + Arabic.">
+<meta property="og:title" content="Track Your Expenses · تتبّع مصاريفك">
+<meta property="og:description" content="Free Google Sheets template: plan, budget, log and save. English + Arabic.">
+<meta property="og:image" content="https://abdulhamidalashi.github.io/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy2:#132E52;--teal:#0E7C7B;--teal-l:#E3F2F1;--amber:#B45309;--amber-l:#FEF3E2;--ink:#1B2430;--muted:#5B6776;--line:#DCE3EA;--bg:#F4F7FA;--r:16px;--shadow:0 10px 30px rgba(11,31,58,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+html[dir=rtl] body{font-family:Tajawal,Inter,system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:18px 0 64px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.2px}
+.lang{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer;min-height:44px}
+.hero{margin-top:40px}
+.tag{display:inline-block;background:rgba(127,209,206,.16);color:#7FD1CE;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.1;margin:14px 0 12px;font-weight:800}
+.lead{font-size:18px;color:#D5DEE9;max-width:600px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 26px;border-radius:14px;box-shadow:0 8px 24px rgba(14,124,123,.35);min-height:48px}
+.cta:hover{filter:brightness(1.08)}
+.note{margin-top:12px;font-size:14px;color:#AFC0D3}
+main{margin-top:-36px}
+.card{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:28px;margin-bottom:22px}
+h2{font-size:22px;color:var(--navy);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.f{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+.f .ic{width:40px;height:40px;border-radius:10px;background:var(--teal-l);color:var(--teal);display:grid;place-items:center;font-size:20px;margin-bottom:10px}
+.f h3{font-size:16px;color:var(--navy);margin-bottom:4px}
+.f p{font-size:14px;color:var(--muted)}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:12px}
+ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+ol.steps li::before{content:counter(s);flex:0 0 34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700}
+.easy{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--teal-l);color:var(--teal);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.privacy{background:var(--amber-l);border-left:4px solid var(--amber);border-radius:12px;padding:14px 16px;font-size:15px}
+html[dir=rtl] .privacy{border-left:0;border-right:4px solid var(--amber)}
+.creator{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.creator img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--teal-l)}
+.creator .who{flex:1;min-width:200px}
+.creator .who b{font-size:18px;color:var(--navy)}
+.creator .who span{display:block;color:var(--muted);font-size:14px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.links a{text-decoration:none;border-radius:12px;padding:11px 16px;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.l1{background:var(--navy);color:#fff}.l2{background:#0A66C2;color:#fff}.l3{background:var(--teal);color:#fff}
+.center{text-align:center}
+.cta.dark{box-shadow:none;margin-top:6px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 34px}
+html[dir=rtl] .cta span[aria-hidden]{display:inline-block;transform:scaleX(-1)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><div class="brand" data-t="brand">Track Your Expenses</div><button class="lang" id="lang" aria-label="Switch language">عربي</button></div>
+    <div class="hero">
+      <span class="tag" data-t="tag">Free · Google Sheets · English + Arabic</span>
+      <h1 data-t="h1">Know where your money goes.</h1>
+      <p class="lead" data-t="lead">A simple, free template to plan your month, set a budget, record what you spend, and save for your goals.</p>
+      <a class="cta" id="cta1" href="#" target="_blank" rel="noopener"><span data-t="cta">Get your free copy</span> <span aria-hidden="true">→</span></a>
+      <p class="note" data-t="note">Opens Google Sheets and makes your own private copy. You need a free Google account.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <h2 data-t="whatH">What's inside</h2>
+    <div class="grid">
+      <div class="f"><div class="ic">📅</div><h3 data-t="f1h">Plan</h3><p data-t="f1p">List money in and out by date. Your balance updates by itself and warns you before it drops below zero.</p></div>
+      <div class="f"><div class="ic">🎯</div><h3 data-t="f2h">Budget</h3><p data-t="f2p">Set a monthly limit for each category. See what is left, with orange at 80% and red when you go over.</p></div>
+      <div class="f"><div class="ic">🧾</div><h3 data-t="f3h">Log</h3><p data-t="f3p">Record each purchase in seconds. Pick the category and payment type from a list.</p></div>
+      <div class="f"><div class="ic">🏦</div><h3 data-t="f4h">Goals</h3><p data-t="f4p">Add savings goals and a date. It tells you how much to save each month.</p></div>
+    </div>
+  </section>
+  <section class="card">
+    <h2 data-t="easyH">Easier than a normal spreadsheet</h2>
+    <div class="easy">
+      <span class="chip" data-t="c1">📆 Calendar to pick dates</span>
+      <span class="chip" data-t="c2">⬇️ Drop-down lists for categories</span>
+      <span class="chip" data-t="c3">🔢 Numbers only where money goes</span>
+      <span class="chip" data-t="c4">🟩 Green cells = you type</span>
+      <span class="chip" data-t="c5">🔒 Totals calculate themselves</span>
+      <span class="chip" data-t="c6">🌍 Any currency</span>
+    </div>
+  </section>
+  <section class="card">
+    <h2 data-t="howH">How to start (1 minute)</h2>
+    <ol class="steps">
+      <li data-t="s1">Tap "Get your free copy", then "Make a copy".</li>
+      <li data-t="s2">Open the Plan tab and type your money today as the starting balance.</li>
+      <li data-t="s3">Set your monthly budget, then log each purchase. That's it.</li>
+    </ol>
+    <p class="privacy" style="margin-top:18px" data-t="priv">🔒 Your copy is yours only. Nobody else, including me, can see what you type. This is a planning tool, not financial advice.</p>
+  </section>
+  <section class="card">
+    <div class="creator">
+      <img src="avatar.jpg" alt="Abdulhamid Alashi" width="72" height="72">
+      <div class="who"><b>Abdulhamid Alashi</b><span data-t="made">Made with care. Free for everyone.</span></div>
+    </div>
+    <div class="links">
+      <a class="l1" href="https://abdulhamidalashi.github.io" rel="noopener" data-t="web">🌐 Website</a>
+      <a class="l2" href="https://www.linkedin.com/in/abdulhamid-alashi-0741b1238/" rel="noopener">in LinkedIn</a>
+      <a class="l3" href="https://www.instagram.com/abdulhamid194/" rel="noopener">📸 Instagram</a>
+    </div>
+  </section>
+  <div class="center" style="margin:6px 0 26px"><a class="cta dark" id="cta2" href="#" target="_blank" rel="noopener"><span data-t="cta">Get your free copy</span> <span aria-hidden="true">→</span></a></div>
+</main>
+<footer>© 2026 Abdulhamid Alashi · <span data-t="foot">Track Your Expenses</span></footer>
+<script>
+var COPY='https://docs.google.com/spreadsheets/d/1tzddiXzBSArL0tJIuJJ3hSI6EYrfN4gQkhbTR11eb5I/copy';
+document.getElementById('cta1').href=COPY;document.getElementById('cta2').href=COPY;
+var AR={brand:'تتبّع مصاريفك',tag:'مجاني · جداول Google · عربي + إنجليزي',h1:'اعرف أين تذهب أموالك.',lead:'قالب بسيط ومجاني لتخطيط شهرك، ووضع ميزانية، وتسجيل مصاريفك، والادخار لأهدافك.',cta:'احصل على نسختك المجانية',note:'يفتح جداول Google ويصنع نسخة خاصة بك. تحتاج حساب Google مجانيًا.',whatH:'ماذا يحتوي',f1h:'الخطة',f1p:'سجّل الدخل والمصروف حسب التاريخ. الرصيد يتحدّث تلقائيًا وينبّهك قبل أن ينزل تحت الصفر.',f2h:'الميزانية',f2p:'ضع حدًا شهريًا لكل فئة. ترى المتبقي، باللون البرتقالي عند ٨٠٪ والأحمر عند التجاوز.',f3h:'السجل',f3p:'سجّل كل عملية شراء في ثوانٍ. اختر الفئة وطريقة الدفع من قائمة.',f4h:'الأهداف',f4p:'أضف أهداف الادخار وتاريخها، وسيخبرك كم تدّخر كل شهر.',easyH:'أسهل من الجداول العادية',c1:'📆 تقويم لاختيار التاريخ',c2:'⬇️ قوائم منسدلة للفئات',c3:'🔢 أرقام فقط في خانات المال',c4:'🟩 الخانات الخضراء = تكتب فيها',c5:'🔒 المجاميع تُحسب تلقائيًا',c6:'🌍 أي عملة',howH:'كيف تبدأ (دقيقة واحدة)',s1:'اضغط "احصل على نسختك المجانية" ثم "إنشاء نسخة".',s2:'افتح صفحة الخطة واكتب رصيدك الحالي كرصيد افتتاحي.',s3:'ضع ميزانيتك الشهرية ثم سجّل مشترياتك. هذا كل شيء.',priv:'🔒 نسختك لك وحدك. لا أحد غيرك، ولا أنا، يستطيع رؤية ما تكتبه. هذه أداة للتخطيط وليست نصيحة مالية.',made:'صُنع بعناية. مجاني للجميع.',web:'🌐 الموقع',foot:'تتبّع مصاريفك'};
+var EN={};document.querySelectorAll('[data-t]').forEach(function(e){EN[e.getAttribute('data-t')]=EN[e.getAttribute('data-t')]||e.textContent;});
+var ar=false;function apply(){var d=ar?AR:EN;document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(d[k])e.textContent=d[k];});document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';document.getElementById('lang').textContent=ar?'English':'عربي';}
+document.getElementById('lang').onclick=function(){ar=!ar;apply();};
+if((navigator.language||'').slice(0,2)==='ar'){ar=true;apply();}
+</script>
+</body>
+</html>
