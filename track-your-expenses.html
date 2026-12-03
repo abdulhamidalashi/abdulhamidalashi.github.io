@@ -25,8 +25,9 @@ header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;pa
 .tag{display:inline-block;background:rgba(127,209,206,.16);color:#7FD1CE;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 h1{font-size:clamp(32px,6vw,50px);line-height:1.1;margin:14px 0 12px;font-weight:800}
 .lead{font-size:18px;color:#D5DEE9;max-width:600px}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 26px;border-radius:14px;box-shadow:0 8px 24px rgba(14,124,123,.35);min-height:48px}
+.cta{margin-inline-end:10px;display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 26px;border-radius:14px;box-shadow:0 8px 24px rgba(14,124,123,.35);min-height:48px}
 .cta:hover{filter:brightness(1.08)}
+.xl{display:inline-flex;align-items:center;margin:14px 0 0 0;color:#fff;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:14px 20px;min-height:48px}.xl:hover{background:rgba(255,255,255,.1)}
 .note{margin-top:12px;font-size:14px;color:#AFC0D3}
 main{margin-top:-36px}
 .card{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:28px;margin-bottom:22px}
@@ -66,7 +67,8 @@ html[dir=rtl] .cta span[aria-hidden]{display:inline-block;transform:scaleX(-1)}
       <h1 data-t="h1">Know where your money goes.</h1>
       <p class="lead" data-t="lead">A simple, free template to plan your month, set a budget, record what you spend, and save for your goals.</p>
       <a class="cta" id="cta1" href="#" target="_blank" rel="noopener"><span data-t="cta">Get your free copy</span> <span aria-hidden="true">→</span></a>
-      <p class="note" data-t="note">Opens Google Sheets and makes your own private copy. You need a free Google account.</p>
+      <a class="xl" id="xl1" href="#" rel="noopener"><span data-t="xl">⬇ Download for Excel</span></a>
+      <p class="note" data-t="note">The first button makes your own private copy in Google Sheets (needs a free Google account). The second downloads an Excel file, no account needed.</p>
     </div>
   </div>
 </header>
@@ -116,8 +118,8 @@ html[dir=rtl] .cta span[aria-hidden]{display:inline-block;transform:scaleX(-1)}
 <footer>© 2026 Abdulhamid Alashi · <span data-t="foot">Track Your Expenses</span></footer>
 <script>
 var COPY='https://docs.google.com/spreadsheets/d/1tzddiXzBSArL0tJIuJJ3hSI6EYrfN4gQkhbTR11eb5I/copy';
-document.getElementById('cta1').href=COPY;document.getElementById('cta2').href=COPY;
-var AR={brand:'تتبّع مصاريفك',tag:'مجاني · جداول Google · عربي + إنجليزي',h1:'اعرف أين تذهب أموالك.',lead:'قالب بسيط ومجاني لتخطيط شهرك، ووضع ميزانية، وتسجيل مصاريفك، والادخار لأهدافك.',cta:'احصل على نسختك المجانية',note:'يفتح جداول Google ويصنع نسخة خاصة بك. تحتاج حساب Google مجانيًا.',whatH:'ماذا يحتوي',f1h:'الخطة',f1p:'سجّل الدخل والمصروف حسب التاريخ. الرصيد يتحدّث تلقائيًا وينبّهك قبل أن ينزل تحت الصفر.',f2h:'الميزانية',f2p:'ضع حدًا شهريًا لكل فئة. ترى المتبقي، باللون البرتقالي عند ٨٠٪ والأحمر عند التجاوز.',f3h:'السجل',f3p:'سجّل كل عملية شراء في ثوانٍ. اختر الفئة وطريقة الدفع من قائمة.',f4h:'الأهداف',f4p:'أضف أهداف الادخار وتاريخها، وسيخبرك كم تدّخر كل شهر.',easyH:'أسهل من الجداول العادية',c1:'📆 تقويم لاختيار التاريخ',c2:'⬇️ قوائم منسدلة للفئات',c3:'🔢 أرقام فقط في خانات المال',c4:'🟩 الخانات الخضراء = تكتب فيها',c5:'🔒 المجاميع تُحسب تلقائيًا',c6:'🌍 أي عملة',howH:'كيف تبدأ (دقيقة واحدة)',s1:'اضغط "احصل على نسختك المجانية" ثم "إنشاء نسخة".',s2:'افتح صفحة الخطة واكتب رصيدك الحالي كرصيد افتتاحي.',s3:'ضع ميزانيتك الشهرية ثم سجّل مشترياتك. هذا كل شيء.',priv:'🔒 نسختك لك وحدك. لا أحد غيرك، ولا أنا، يستطيع رؤية ما تكتبه. هذه أداة للتخطيط وليست نصيحة مالية.',made:'صُنع بعناية. مجاني للجميع.',web:'🌐 الموقع',foot:'تتبّع مصاريفك'};
+document.getElementById('cta1').href=COPY;document.getElementById('xl1').href=COPY.replace('/copy','/export?format=xlsx');document.getElementById('cta2').href=COPY;
+var AR={brand:'تتبّع مصاريفك',tag:'مجاني · جداول Google · عربي + إنجليزي',h1:'اعرف أين تذهب أموالك.',lead:'قالب بسيط ومجاني لتخطيط شهرك، ووضع ميزانية، وتسجيل مصاريفك، والادخار لأهدافك.',cta:'احصل على نسختك المجانية',xl:'⬇ تحميل لملف Excel',note:'الزر الأول يصنع نسختك الخاصة في جداول Google (يحتاج حساب Google). الزر الثاني يحمّل ملف Excel بدون حساب.',whatH:'ماذا يحتوي',f1h:'الخطة',f1p:'سجّل الدخل والمصروف حسب التاريخ. الرصيد يتحدّث تلقائيًا وينبّهك قبل أن ينزل تحت الصفر.',f2h:'الميزانية',f2p:'ضع حدًا شهريًا لكل فئة. ترى المتبقي، باللون البرتقالي عند ٨٠٪ والأحمر عند التجاوز.',f3h:'السجل',f3p:'سجّل كل عملية شراء في ثوانٍ. اختر الفئة وطريقة الدفع من قائمة.',f4h:'الأهداف',f4p:'أضف أهداف الادخار وتاريخها، وسيخبرك كم تدّخر كل شهر.',easyH:'أسهل من الجداول العادية',c1:'📆 تقويم لاختيار التاريخ',c2:'⬇️ قوائم منسدلة للفئات',c3:'🔢 أرقام فقط في خانات المال',c4:'🟩 الخانات الخضراء = تكتب فيها',c5:'🔒 المجاميع تُحسب تلقائيًا',c6:'🌍 أي عملة',howH:'كيف تبدأ (دقيقة واحدة)',s1:'اضغط "احصل على نسختك المجانية" ثم "إنشاء نسخة".',s2:'افتح صفحة الخطة واكتب رصيدك الحالي كرصيد افتتاحي.',s3:'ضع ميزانيتك الشهرية ثم سجّل مشترياتك. هذا كل شيء.',priv:'🔒 نسختك لك وحدك. لا أحد غيرك، ولا أنا، يستطيع رؤية ما تكتبه. هذه أداة للتخطيط وليست نصيحة مالية.',made:'صُنع بعناية. مجاني للجميع.',web:'🌐 الموقع',foot:'تتبّع مصاريفك'};
 var EN={};document.querySelectorAll('[data-t]').forEach(function(e){EN[e.getAttribute('data-t')]=EN[e.getAttribute('data-t')]||e.textContent;});
 var ar=false;function apply(){var d=ar?AR:EN;document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(d[k])e.textContent=d[k];});document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';document.getElementById('lang').textContent=ar?'English':'عربي';}
 document.getElementById('lang').onclick=function(){ar=!ar;apply();};
