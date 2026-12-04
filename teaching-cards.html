@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free teaching cards: Rosenshine + Work Smarter · To Be a Teacher</title>
+<meta name="description" content="Free one-page cards for teachers in English and Arabic: Rosenshine's 10 Principles with a Try it idea for each, plus the Pareto 80/20 principle and Parkinson's Law.">
+<meta property="og:title" content="Free teaching cards: Rosenshine's 10 Principles + Work Smarter">
+<meta property="og:description" content="One-page desk cards in English and Arabic, with a ready-to-use lesson idea for every principle.">
+<meta property="og:image" content="https://abdulhamidalashi.github.io/thumb-rosenshine.jpg">
+<link rel="icon" href="avatar-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tile:#F5F5F7;--ink:#1D1D1F;--ink2:#515154;--line:#E3E3E8;--accent:#4B32D6;--pink:#B5307E;--grad:linear-gradient(90deg,#4B32D6 0%,#8B2FC9 50%,#C2307A 100%)}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0F12;--tile:#18181C;--ink:#F5F5F7;--ink2:#B4B4BB;--line:#2A2A31;--accent:#A99BFF;--pink:#FF8FCB;--grad:linear-gradient(90deg,#A99BFF 0%,#D08CFF 50%,#FF8FCB 100%)}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:12px;flex-wrap:wrap;max-width:1080px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center;gap:10px}
+.nav img{width:28px;height:28px;border-radius:50%}
+.nav .cta{color:var(--accent)}
+.head{text-align:center;padding:56px 0 36px}
+.eyebrow{font-weight:600;color:var(--pink);font-size:17px;margin-bottom:10px}
+.head h1{font-size:clamp(40px,7vw,72px);margin-bottom:16px}
+.head h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head p{color:var(--ink2);font-size:20px;max-width:620px;margin:0 auto}
+.why{background:var(--tile);border-radius:24px;padding:26px 30px;margin-bottom:40px}
+.why b{color:var(--ink)}
+.why p{margin:0;color:var(--ink2)}
+h2.sec{font-size:clamp(28px,4vw,36px);margin:0 0 20px}
+.steps{list-style:none;margin:0 0 48px;padding:0;display:flex;flex-direction:column;gap:16px}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 24px;border:1px solid var(--line);border-radius:20px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--grad);color:#fff;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center}
+@media (prefers-color-scheme:dark){.num{color:#0F0F12}}
+.steps h3{font-size:23px;margin:4px 0 6px}
+.steps p{margin:0 0 6px;color:var(--ink2)}
+.steps .say{margin:8px 0 0;font-size:15px;color:var(--ink);background:var(--tile);border-radius:12px;padding:10px 14px}
+.steps .say b{color:var(--accent)}
+.board{background:#000;color:#F5F5F7;border-radius:28px;padding:34px 36px;margin-bottom:16px}
+.board .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.board h3{font-size:36px}
+.pill{background:#F5F5F7;color:#000;border-radius:999px;padding:6px 16px;font-weight:600;font-size:15px}
+.q{display:grid;grid-template-columns:34px 1fr;gap:12px;border-top:1px solid #2C2C2E;padding:18px 0}
+.q .n{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:26px;color:#B6A9FF}
+.q small{display:block;font-weight:700;letter-spacing:.12em;font-size:13px;color:#A1A1A6;text-transform:uppercase}
+.q span{font-size:20px}
+.board .done{border-top:1px solid #2C2C2E;padding-top:16px;color:#A1A1A6}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:48px}
+.btn{font:inherit;font-weight:600;min-height:48px;padding:12px 24px;border-radius:999px;border:0;cursor:pointer;font-size:17px;background:var(--accent);color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+@media (prefers-color-scheme:dark){.btn{color:#0F0F12}}
+.btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:48px}
+.tip{background:var(--tile);border-radius:20px;padding:22px 24px}
+.tip h3{font-size:20px;margin-bottom:8px}
+.tip ul{margin:0;padding-left:20px;color:var(--ink2)}
+.tip li{margin:4px 0}
+.src{font-size:14px;color:var(--ink2);border-top:1px solid var(--line);padding-top:20px;margin-bottom:40px}
+.src ol{padding-left:20px;margin:8px 0 0}
+footer{border-top:1px solid var(--line);color:var(--ink2);padding:24px 0;font-size:14px}
+footer a{color:var(--ink)}
+@media (max-width:700px){.tips{grid-template-columns:1fr}.steps li{grid-template-columns:1fr}.board{padding:26px 22px}}
+@media print{.nav,.actions,footer,.head p,.why,.steps,.tips,.src,h2.sec.hide-print{display:none!important}body{background:#fff}.board{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style>
+.cardsec{margin:0 0 56px;scroll-margin-top:70px}
+.cardsec h2{font-size:clamp(30px,4.5vw,42px);margin-bottom:10px}
+.cardsec .lead{color:var(--ink2);font-size:19px;margin:0 0 20px}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{font:inherit;font-weight:600;min-height:44px;padding:8px 20px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--accent);color:#fff}
+.preview{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#FFE200;margin-bottom:16px}
+.preview img{display:block;width:100%;height:auto}
+.inside{background:var(--tile);border-radius:20px;padding:20px 24px;margin-bottom:18px}
+.inside ul{margin:6px 0 0;padding-left:20px;color:var(--ink2)} .inside li{margin:4px 0}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a href="index.html"><img src="avatar-small.jpg" alt="" width="28" height="28">To Be a Teacher</a>
+<a class="cta" href="index.html#library">More free guides ›</a>
+</div></header>
+<main class="wrap">
+<div class="head">
+<div class="eyebrow">Free cards · Any subject · English + العربية</div>
+<h1>Teaching cards that <span>fit on a desk.</span></h1>
+<p>One page each. What the idea means, what it looks like in class, a “Try it” for your next lesson, and what it means for leaders.</p>
+</div>
+<section class="cardsec" id="rosenshine">
+<div class="eyebrow">Card 1 · Teaching</div><h2>Rosenshine's 10 Principles of Instruction</h2><p class="lead">The 10 habits behind lessons that stick, from Barak Rosenshine's research, with one ready-to-use idea for each.</p>
+<div class="tabs" role="group" aria-label="Language"><button type="button" aria-pressed="true" data-img="rosenshine-cards-en.jpg">English</button><button type="button" aria-pressed="false" data-img="rosenshine-cards-ar.jpg">العربية</button></div>
+<div class="preview"><img src="rosenshine-cards-en.jpg" alt="Rosenshine's 10 Principles of Instruction card" width="1240" height="1754" loading="lazy"></div>
+<div class="inside"><b>On every card</b><ul><li><b>Means</b>: the principle in one line</li><li><b>In class</b>: what it looks like</li><li><b>Try it</b>: one idea for your next lesson, e.g. a Do Now, hinge question with ABCD cards, or DIRT time</li><li><b>Leader</b>: the same idea for school leaders</li></ul></div>
+<div class="actions"><a class="btn" href="rosenshine-cards-print.pdf" download>Download print sheet (PDF, 4 per A4)</a><a class="btn ghost" href="rosenshine-cards-en.jpg" download>English image</a><a class="btn ghost" href="rosenshine-cards-ar.jpg" download>Arabic image</a></div>
+</section>
+<section class="cardsec" id="work-smarter">
+<div class="eyebrow">Card 2 · Workload</div><h2>Work Smarter: 80/20 + Parkinson's Law</h2><p class="lead">Two principles to plan smarter, not longer.</p>
+<div class="tabs" role="group" aria-label="Language"><button type="button" aria-pressed="true" data-img="work-smarter-en.jpg">English</button><button type="button" aria-pressed="false" data-img="work-smarter-ar.jpg">العربية</button></div>
+<div class="preview"><img src="work-smarter-en.jpg" alt="Work Smarter: 80/20 + Parkinson's Law card" width="1240" height="1754" loading="lazy"></div>
+<div class="inside"><b>On every card</b><ul><li><b>The Pareto Principle (80/20)</b>: reteach the top 2 mistakes, not everything</li><li><b>Parkinson's Law</b>: a visible timer and a “Beat the clock” Do Now</li><li><b>Watch out</b>: fit the time to the task, especially for EAL learners</li></ul></div>
+<div class="actions"><a class="btn" href="work-smarter-print.pdf" download>Download print sheet (PDF, 4 per A4)</a><a class="btn ghost" href="work-smarter-en.jpg" download>English image</a><a class="btn ghost" href="work-smarter-ar.jpg" download>Arabic image</a></div>
+</section>
+<div class="src"><b>Sources</b>
+<ol>
+<li>Rosenshine, B. (2012). Principles of Instruction: Research-based strategies that all teachers should know. <i>American Educator</i>, 36(1), 12–19.</li>
+<li>Parkinson, C. N. (1955). Parkinson's Law. <i>The Economist</i>, 19 November 1955.</li>
+<li>The Pareto principle (80/20 rule), named after the economist Vilfredo Pareto.</li>
+</ol></div>
+</main>
+<footer><div class="wrap">Part of the <a href="index.html">To Be a Teacher</a> · Free for every teacher · #ToBeATeacher</div></footer>
+<script>
+document.querySelectorAll('.tabs').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});g.parentNode.querySelector('.preview img').src=b.getAttribute('data-img');})});
+</script>
+<script data-goatcounter="https://alashitoolkit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
